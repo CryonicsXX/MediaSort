@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/Cargo.toml
+!/Cargo.lock
+!/build.rs
+!/MediaSort.ico
+!/README.md
+!/README.ru.md
+!/LICENSE
+!/src/
+/src/*
+!/src/*.rs
